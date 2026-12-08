@@ -1,6 +1,8 @@
 name: Run tests on the PR and write the documentation
 
 on:
+  push:
+    branches: [tmp-ci-run]
   pull_request:
     branches: [main]
 
